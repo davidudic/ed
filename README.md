@@ -1,1 +1,1 @@
-puvodni text - zmena branch 1
+absolutni zmena
